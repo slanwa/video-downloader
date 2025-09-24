@@ -1,0 +1,68 @@
+/* Global reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  text-align: center;
+  line-height: 1.7; /* improve text readability */
+}
+
+/* Container for all pages */
+.page {
+  max-width: 900px;   /* slightly wider */
+  margin: 80px auto;  /* more space from top/bottom */
+  padding: 60px;      /* more space inside */
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: bold;
+  margin-bottom: 30px; /* more breathing room */
+  color: #222;
+}
+
+/* Navbar */
+nav {
+  margin: 40px 0; /* more space above/below */
+}
+
+nav a {
+  margin: 0 25px;  /* more spacing between links */
+  text-decoration: none;
+  font-weight: bold;
+  color: #0077cc;
+  padding: 12px 20px; /* bigger clickable area */
+  border-radius: 14px;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+
+nav a:hover {
+  background: #0077cc;
+  color: #fff;
+}
+
+/* Buttons */
+button {
+  padding: 14px 24px; /* larger button */
+  margin-top: 30px;   /* more gap from text */
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #005fa3;
+}
+.label{
+  margin-right: 20px;
+}
